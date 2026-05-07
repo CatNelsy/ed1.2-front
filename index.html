@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulador de Operaciones de Conjuntos</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container app-shell">
+    <section class="hero card">
+      <p class="badge">INF220 - Estructuras de Datos I</p>
+      <h1>Simulador de Operaciones de Conjuntos</h1>
+      <p class="subtitle">
+        Define los conjuntos A y B para calcular union, interseccion, diferencias,
+        diferencia simetrica, relacion de subconjunto y superconjunto.
+      </p>
+    </section>
+
+    <section class="grid-layout">
+      <article class="card form-card">
+        <h2>Entrada de conjuntos</h2>
+        <p class="helper-text">
+          Separa elementos por coma o espacio. Puedes mezclar numeros y texto.
+        </p>
+
+        <label for="setA">Conjunto A</label>
+        <input id="setA" type="text" placeholder="Ej: 1,2,3,4 o rojo,azul,verde" />
+
+        <label for="setB">Conjunto B</label>
+        <input id="setB" type="text" placeholder="Ej: 3,4,5,6 o azul,negro" />
+
+        <div class="actions">
+          <button id="btnCalcular" type="button">Calcular operaciones</button>
+          <button id="btnLimpiar" type="button" class="ghost">Limpiar</button>
+        </div>
+        <p id="error" class="error"></p>
+      </article>
+
+      <article class="card result-card">
+        <h2>Resultados</h2>
+        <div id="estadoInicial" class="placeholder">
+          Completa A y B para ver los resultados.
+        </div>
+        <div id="resultados"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
